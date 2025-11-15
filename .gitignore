@@ -1,0 +1,25 @@
+# Compiled class files
+*.class
+
+# Package directories
+bin/
+out/
+
+# Eclipse
+.settings/
+*.classpath
+*.project
+
+# VSCode
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
